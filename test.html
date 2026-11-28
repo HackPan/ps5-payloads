@@ -6,17 +6,9 @@
     <title>PS5 实用插件与软件大全</title>
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #e0e0e0; max-width: 1200px; margin: 0 auto; padding: 20px; background-color: #121212; scroll-behavior: smooth; }
-        h1 { text-align: center; color: #ffffff; border-bottom: 2px solid #3b82f6; padding-bottom: 10px; text-shadow: 0 0 10px rgba(59, 130, 246, 0.3); margin-bottom: 10px; }
+        h1 { text-align: center; color: #ffffff; border-bottom: 2px solid #3b82f6; padding-bottom: 10px; text-shadow: 0 0 10px rgba(59, 130, 246, 0.3); margin-bottom: 20px; }
         h2 { color: #93c5fd; margin-top: 40px; border-left: 4px solid #3b82f6; padding-left: 10px; }
         .status-bar { text-align: center; color: #a0aec0; font-size: 0.9em; margin-bottom: 10px; }
-        
-        /* 顶部英文简介样式 */
-        .intro-text {
-            text-align: center; color: #9ca3af; font-size: 0.9em;
-            margin: 15px auto 25px auto; max-width: 850px; line-height: 1.6;
-            background-color: rgba(30, 30, 30, 0.6); padding: 15px;
-            border-radius: 8px; border: 1px solid #333;
-        }
 
         /* 顶部导航栏 */
         .navbar { display: flex; justify-content: center; gap: 20px; margin: 20px 0; }
@@ -49,6 +41,10 @@
         .download-btn { display: inline-block; background-color: #2563eb; color: white; padding: 6px 12px; border-radius: 6px; text-align: center; white-space: nowrap; }
         .download-btn:hover { background-color: #1d4ed8; }
         
+        /* 夸克网盘专属按钮 */
+        .quark-btn { display: inline-block; background-color: #0284c7; color: white; padding: 6px 12px; border-radius: 6px; text-align: center; white-space: nowrap; }
+        .quark-btn:hover { background-color: #0369a1; text-decoration: none; }
+
         .note { background-color: rgba(245, 158, 11, 0.1); color: #fcd34d; padding: 15px; border-left: 4px solid #f59e0b; border-radius: 4px; margin-bottom: 20px; }
         .note code { background-color: rgba(0,0,0,0.3); padding: 2px 6px; border-radius: 4px; color: #fcd34d; }
         
@@ -61,12 +57,6 @@
 <body>
 
     <h1>🧰 PS5 实用插件与软件大全</h1>
-
-    <!-- 顶部英文简介 -->
-    <div class="intro-text">
-        <strong>Welcome to the Ultimate PS5 Homebrew & Payload Hub.</strong><br>
-        A curated, Chinese-localized directory of essential tools for the PS5 jailbreak community. All dynamic payload data is automatically synced with the latest mirror source to ensure you always get the newest versions and direct download links.
-    </div>
 
     <!-- 顶部导航 -->
     <div class="navbar">
@@ -83,7 +73,7 @@
 
     <!-- ================= 第一部分：核心插件 ================= -->
     <h2 id="plugins">⚙️ 核心破解插件</h2>
-    <div class="status-bar" id="status-bar">🔄 正在直连服务器获取最新插件数据...</div>
+    <div class="status-bar" id="status-bar">✅ 数据已内置（基于 2026-11-28 最新版本）</div>
 
     <table>
         <thead>
@@ -117,7 +107,27 @@
             </tr>
         </thead>
         <tbody>
-            <!-- 软件列表 (手动内置) -->
+            <!-- Switch 模拟器及游戏资源 -->
+            <tr>
+                <td class="payload-name">ProsperoEden</td>
+                <td><span class="version">稳定版</span></td>
+                <td class="update-time">2026-11-09</td>
+                <td class="desc-col"><span class="desc-zh">【Switch模拟器】</span> 专为 PS5 移植的 Switch 模拟器，经过长期迭代现已非常稳定。支持绝大多数热门 Switch 游戏，帧率流畅，搭配 DualSense 手柄体验极佳。</td>
+                <td><span class="tag tag-rec">推荐</span></td>
+                <td><a href="https://pan.quark.cn/s/38281108d23e#/list/share" class="quark-btn" target="_blank">资源来源</a></td>
+                <td><a href="https://pan.quark.cn/s/38281108d23e#/list/share" class="quark-btn" target="_blank">夸克网盘</a></td>
+            </tr>
+            <tr>
+                <td class="payload-name">Switch 游戏资源</td>
+                <td><span class="version">-</span></td>
+                <td class="update-time">2026-11-08</td>
+                <td class="desc-col"><span class="desc-zh">【资源下载】</span> 来自网友分享的 Switch 游戏 ROM 资源合集（夸克网盘）。注意：需要自备 Switch 系统固件（Firmware）和密钥文件（Keys），且下载后需在电脑或手机上转存。</td>
+                <td><span class="tag tag-rec">推荐</span></td>
+                <td><span style="color:#9ca3af;">网盘分享</span></td>
+                <td><a href="https://pan.quark.cn/s/38281108d23e#/list/share" class="quark-btn" target="_blank">夸克网盘</a></td>
+            </tr>
+
+            <!-- 其他软件 -->
             <tr>
                 <td class="payload-name">ProsperoTV</td>
                 <td><span class="version">v1.0.0</span></td>
@@ -251,35 +261,36 @@
     </footer>
 
     <script>
-        // 中文翻译字典 (用于匹配抓取回来的插件名)
-        const zhDatabase = {
-            "kstuff-lite": { desc: "【核心引擎】 精简版 kstuff。让破解游戏和自制程序能跑起来的底层补丁。", tag: "必装" },
-            "ShadowMountPlus": { desc: "【游戏挂载】 全自动后台挂载器。把你外接硬盘或内置文件夹里的游戏自动显示在桌面上。", tag: "必装" },
-            "nanoDNS": { desc: "【防更新利器】 本地 DNS 代理服务器。配合 127.0.0.1 使用，拦截索尼更新服务器，保护系统版本。", tag: "必装" },
-            "onionHEN": { desc: "【整合工具箱】 基于 etaHEN 构建，自带金手指、防更新、监控条等实用功能，省去挨个发插件的麻烦。", tag: "推荐" },
-            "ps5-web-file-manager": { desc: "【文件管理】 带网页界面的文件管理器。电脑浏览器输入 PS5 IP 即可管理文件。", tag: "推荐" },
-            "pldmgr": { desc: "【载荷管理器】 现代化网页仪表盘，方便在电脑上管理、导入和自动加载 PS5 插件。", tag: "推荐" },
-            "PKG-Manager": { desc: "【安装器】 直接从 U 盘、光盘或 SMB 共享中浏览并安装 PKG 格式游戏。", tag: "推荐" },
-            "LiveShell": { desc: "【动态壁纸】 为 PS5 主屏幕添加动态背景视频（支持自定义 mp4）。", tag: "推荐" },
-            "ps4mount": { desc: "【PS4游戏直读】 免安装，直接从 U 盘挂载并运行 PS4 FPKG 游戏。", tag: "按需" },
-            "NeoEnabler": { desc: "【PS4画质解锁】 让没有 PS4 Pro 补丁的 PS4 游戏获得更高分辨率补丁。", tag: "按需" },
-            "CheatRunner": { desc: "【金手指】 基于网页的游戏作弊修改器。", tag: "按需" },
-            "garlic-savemgr": { desc: "【存档管理】 带网页界面的存档解密、加密和浏览工具。", tag: "按需" },
-            "ftpsrv": { desc: "【FTP传输】 简单的 FTP 服务器，监听 2121 端口，用电脑 FileZilla 传文件。", tag: "按需" },
-            "ftpsrv-drakmor": { desc: "【FTP传输-修改版】 drakmor 修改的稳定版 FTP 服务器。", tag: "按需" },
-            "ps5upload": { desc: "【极速传输】 从电脑向 PS5 高速传输文件（需配合电脑端软件）。", tag: "按需" },
-            "elfldr": { desc: "【载荷加载器】 监听 9021 端口，接收并运行发送过来的 ELF 文件。", tag: "按需" },
-            "ps5-date-time-sync": { desc: "【时间同步】 使用公共 NTP 服务器自动恢复系统日期和时间。", tag: "按需" },
-            "WebKit-Autoloader-Installer": { desc: "【网页破解辅助】 在桌面安装 WebKit 自动加载器（支持 7.00-13.60）。", tag: "按需" },
-            "ps5-linux-loader": { desc: "【Linux引导】 利用 HV 漏洞运行自定义引导加载程序的 Linux 载荷。", tag: "极客" },
-            "ps5-app-dumper": { desc: "【文件导出】 将 PS5 的应用程序文件提取导出到连接的 U 盘。", tag: "极客" },
-            "ps5-dump-forge": { desc: "【Dump工具包】 用于处理 PS5 游戏 Dump 文件的工具包。", tag: "极客" },
-            "etaHEN": { desc: "【全能破解环境】 经典的 AIO 破解集成包（建议用 OnionHEN 替代）。", tag: "极客" },
-            "websrv": { desc: "【Web服务器】 在 PS5 上运行一个简单的 Web 服务器（监听 8080 端口）。", tag: "极客" },
-            "shsrv": { desc: "【Shell服务器】 提供一个类似 Telnet 的 Shell 服务器（监听 2323 端口）。", tag: "极客" },
-            "klogsrv": { desc: "【内核日志】 将 PS5 的内核日志重定向到端口 3232，用于调试。", tag: "极客" },
-            "ps5debug-NG": { desc: "【调试工具】 功能强大的 PS5 调试器，支持内存扫描和注入。", tag: "极客" }
-        };
+        // 最新数据直接内置（解决跨域报错）
+        const pluginData = [
+            { name: "kstuff-lite", version: "v1.11", time: "2026-09-20", tag: "必装", desc: "【核心引擎】 精简版 kstuff。让破解游戏和自制程序能跑起来的底层补丁。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite_v1.11.elf", source: "https://github.com/EchoStretch/kstuff-lite/releases" },
+            { name: "ShadowMountPlus", version: "1.7beta12", time: "2026-11-08", tag: "必装", desc: "【游戏挂载】 全自动后台挂载器。把你外接硬盘或内置文件夹里的游戏自动显示在桌面上。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf", source: "https://github.com/drakmor/ShadowMountPlus/releases" },
+            { name: "nanoDNS", version: "0.4", time: "2026-08-04", tag: "必装", desc: "【防更新利器】 本地 DNS 代理服务器。配合 127.0.0.1 使用，拦截索尼更新服务器，保护系统版本。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf", source: "https://github.com/drakmor/nanoDNS/releases" },
+            { name: "onionHEN", version: "v0.9.0", time: "2026-10-15", tag: "推荐", desc: "【整合工具箱】 基于 etaHEN 构建，自带金手指、防更新、监控条等实用功能，省去挨个发插件的麻烦。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v0.9.0.elf", source: "https://github.com/aydencharles/onionHEN/releases" },
+            { name: "WebKit-Autoloader-Installer", version: "v0.8.4", time: "2026-11-23", tag: "推荐", desc: "【网页破解辅助】 在桌面安装 WebKit 自动加载器（支持 7.00-13.60）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf", source: "https://github.com/itsPLK/ps5-webkit-autoloader/releases" },
+            { name: "ps5upload", version: "v12.6.46", time: "2026-11-28", tag: "推荐", desc: "【极速传输】 从电脑向 PS5 高速传输文件（需配合电脑端软件）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v12.6.46.elf", source: "https://github.com/phantomptr/ps5upload/releases" },
+            { name: "ps5-web-file-manager", version: "v1.15", time: "2026-11-26", tag: "推荐", desc: "【文件管理】 带网页界面的文件管理器。电脑浏览器输入 PS5 IP 即可管理文件。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.15.elf", source: "https://github.com/owendswang/ps5-web-file-manager/releases" },
+            { name: "pldmgr", version: "v0.6.3", time: "2026-10-19", tag: "推荐", desc: "【载荷管理器】 现代化网页仪表盘，方便在电脑上管理、导入和自动加载 PS5 插件。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.3.elf", source: "https://github.com/itsPLK/pldmgr/releases" },
+            { name: "garlic-savemgr", version: "v2.0", time: "2026-11-20", tag: "推荐", desc: "【存档管理】 带网页界面的存档解密、加密和浏览工具。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.elf", source: "https://git.etawen.dev/earthonion/garlic-savemgr/releases" },
+            { name: "PS5Save", version: "v3", time: "2026-11-15", tag: "按需", desc: "【存档备份】 USB 存档备份实用工具。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PS5Save_v3.elf", source: "https://github.com/heni0xyz/PS5Save/releases" },
+            { name: "PKG-Manager", version: "v1.5.1", time: "2026-10-10", tag: "推荐", desc: "【安装器】 直接从 U 盘、光盘或 SMB 共享中浏览并安装 PKG 格式游戏。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PKG-Manager_v1.5.1.elf", source: "https://github.com/itsPLK/ps5-pkg-manager/releases" },
+            { name: "ps4mount", version: "v0.8.0", time: "2026-11-13", tag: "按需", desc: "【PS4游戏直读】 免安装，直接从 U 盘挂载并运行 PS4 FPKG 游戏。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps4mount_v0.8.0.elf", source: "https://github.com/gasb07/ps4mount/releases" },
+            { name: "LiveShell", version: "v1.7.0", time: "2026-11-10", tag: "推荐", desc: "【动态壁纸】 为 PS5 主屏幕添加动态背景视频（支持自定义 mp4）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/LiveShell_v1.7.0.elf", source: "https://github.com/ZiZc3/LiveShell/releases" },
+            { name: "zftpd", version: "v1.7.1", time: "2026-11-27", tag: "按需", desc: "【极速传输】 零拷贝 FTP/HTTP 服务器，传大文件速度极快。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.7.1.elf", source: "https://github.com/seregonwar/zftpd/releases" },
+            { name: "ftpsrv", version: "v0.22", time: "2026-11-08", tag: "按需", desc: "【FTP传输】 简单的 FTP 服务器，监听 2121 端口，用电脑 FileZilla 传文件。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv_v0.22.elf", source: "https://github.com/ps5-payload-dev/ftpsrv/releases" },
+            { name: "elfldr", version: "v0.28", time: "2026-11-19", tag: "按需", desc: "【载荷加载器】 监听 9021 端口，接收并运行发送过来的 ELF 文件。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/elfldr_v0.28.elf", source: "https://github.com/ps5-payload-dev/elfldr/releases" },
+            { name: "NeoEnabler", version: "0.7.0", time: "2026-11-16", tag: "按需", desc: "【PS4画质解锁】 让没有 PS4 Pro 补丁的 PS4 游戏获得更高分辨率补丁。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_0.7.0.elf", source: "https://github.com/gasb07/NeoEnabler/releases" },
+            { name: "CheatRunner", version: "v0.18.1", time: "2026-11-03", tag: "按需", desc: "【金手指】 基于网页的游戏作弊修改器。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf", source: "https://github.com/notmaj0r/CheatRunner/releases" },
+            { name: "ps5-date-time-sync", version: "v1.0.0", time: "2026-08-24", tag: "按需", desc: "【时间同步】 使用公共 NTP 服务器自动恢复系统日期和时间。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-date-time-sync_v1.0.0.elf", source: "https://github.com/kerrdec97/ps5-date-time-sync/releases" },
+            { name: "ps5-linux-loader", version: "v2.5", time: "2026-09-05", tag: "极客", desc: "【Linux引导】 利用 HV 漏洞运行自定义引导加载程序的 Linux 载荷。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-linux-loader_v2.5.elf", source: "https://github.com/ps5-linux/ps5-linux-loader/releases" },
+            { name: "ps5-app-dumper", version: "v2.10", time: "2026-10-03", tag: "极客", desc: "【文件导出】 将 PS5 的应用程序文件提取导出到连接的 U 盘。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf", source: "https://github.com/EchoStretch/ps5-app-dumper/releases" },
+            { name: "ps5-dump-forge", version: "v0.6.0", time: "2026-11-26", tag: "极客", desc: "【Dump工具包】 用于处理 PS5 游戏 Dump 文件的工具包。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.0.elf", source: "https://github.com/quer3q/ps5-dump-forge/releases" },
+            { name: "etaHEN", version: "2.5B", time: "2025-12-25", tag: "极客", desc: "【全能破解环境】 经典的 AIO 破解集成包（建议用 OnionHEN 替代）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin", source: "https://github.com/etaHEN/etaHEN/releases" },
+            { name: "websrv", version: "v0.34", time: "2026-08-02", tag: "极客", desc: "【Web服务器】 在 PS5 上运行一个简单的 Web 服务器（监听 8080 端口）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/websrv_v0.34.elf", source: "https://github.com/ps5-payload-dev/websrv/releases" },
+            { name: "shsrv", version: "v0.20", time: "2026-08-02", tag: "极客", desc: "【Shell服务器】 提供一个类似 Telnet 的 Shell 服务器（监听 2323 端口）。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/shsrv_v0.20.elf", source: "https://github.com/ps5-payload-dev/shsrv/releases" },
+            { name: "klogsrv", version: "v0.9", time: "2026-08-02", tag: "极客", desc: "【内核日志】 将 PS5 的内核日志重定向到端口 3232，用于调试。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/klogsrv_v0.9.elf", source: "https://github.com/ps5-payload-dev/klogsrv/releases" },
+            { name: "ps5debug-NG", version: "1.3.2", time: "2026-09-23", tag: "极客", desc: "【调试工具】 功能强大的 PS5 调试器，支持内存扫描和注入。", dl: "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5debug-NG_1.3.2.elf", source: "https://github.com/Pharaoh2k/ps5debug-NG/releases" }
+        ];
 
         function getTagHtml(tag) {
             if (tag === "必装") return `<span class="tag tag-must">必装</span>`;
@@ -289,60 +300,35 @@
             return `<span class="tag tag-opt">按需</span>`;
         }
 
-        const priorityOrder = ["kstuff-lite", "ShadowMountPlus", "nanoDNS", "onionHEN", "ps5-web-file-manager", "pldmgr", "PKG-Manager"];
+        const priorityOrder = ["kstuff-lite", "ShadowMountPlus", "nanoDNS", "onionHEN", "WebKit-Autoloader-Installer", "ps5upload", "ps5-web-file-manager", "pldmgr", "garlic-savemgr"];
 
-        const TARGET_URL = 'https://itsplk.github.io/ps5-payloads-mirror/payloads.json';
-
-        async function loadPluginData() {
+        // 直接渲染内置数据，告别 CORS 报错
+        document.addEventListener('DOMContentLoaded', () => {
             const tbody = document.getElementById('plugin-tbody');
-            const statusBar = document.getElementById('status-bar');
             
-            try {
-                statusBar.innerHTML = `🔄 正在直连服务器获取最新插件数据...`;
-                const response = await fetch(TARGET_URL);
-                if (!response.ok) throw new Error('网络请求失败');
-                let data = await response.json();
+            // 按核心顺序排序
+            pluginData.sort((a, b) => {
+                let indexA = priorityOrder.indexOf(a.name);
+                let indexB = priorityOrder.indexOf(b.name);
+                if (indexA === -1) indexA = 999;
+                if (indexB === -1) indexB = 999;
+                return indexA - indexB;
+            });
 
-                data = data.filter(item => zhDatabase[item.name] || priorityOrder.includes(item.name));
-                
-                data.sort((a, b) => {
-                    let indexA = priorityOrder.indexOf(a.name);
-                    let indexB = priorityOrder.indexOf(b.name);
-                    if (indexA === -1) indexA = 999;
-                    if (indexB === -1) indexB = 999;
-                    return indexA - indexB;
-                });
-
-                tbody.innerHTML = '';
-                statusBar.innerHTML = `✅ 插件数据已同步 | 数据源：PS5 Payloads Mirror | 获取时间：${new Date().toLocaleString()}`;
-
-                data.forEach(plugin => {
-                    const info = zhDatabase[plugin.name] || { desc: plugin.description, tag: "按需" };
-                    const version = plugin.version || '-';
-                    const updateTime = plugin.last_update || '-';
-                    const downloadUrl = plugin.url || '#';
-                    const sourceUrl = plugin.source || '#';
-
-                    const tr = document.createElement('tr');
-                    tr.innerHTML = `
-                        <td class="payload-name">${plugin.name}</td>
-                        <td><span class="version">${version}</span></td>
-                        <td class="update-time">${updateTime}</td>
-                        <td class="desc-col"><span class="desc-zh">${info.desc.substring(0, 6)}</span>${info.desc.substring(6)}</td>
-                        <td>${getTagHtml(info.tag)}</td>
-                        <td><a href="${sourceUrl}" target="_blank">Source</a></td>
-                        <td><a href="${downloadUrl}" class="download-btn" target="_blank" title="${info.desc}">下载</a></td>
-                    `;
-                    tbody.appendChild(tr);
-                });
-
-            } catch (error) {
-                console.error('获取在线数据失败:', error);
-                statusBar.innerHTML = `<span style="color: #f87171;">⚠️ 数据获取失败（大概率是跨域限制 CORS），请稍后刷新重试。</span>`;
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', loadPluginData);
+            pluginData.forEach(plugin => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="payload-name">${plugin.name}</td>
+                    <td><span class="version">${plugin.version}</span></td>
+                    <td class="update-time">${plugin.time}</td>
+                    <td class="desc-col"><span class="desc-zh">${plugin.desc.substring(0, 6)}</span>${plugin.desc.substring(6)}</td>
+                    <td>${getTagHtml(plugin.tag)}</td>
+                    <td><a href="${plugin.source}" target="_blank">Source</a></td>
+                    <td><a href="${plugin.dl}" class="download-btn" target="_blank" title="${plugin.desc}">下载</a></td>
+                `;
+                tbody.appendChild(tr);
+            });
+        });
     </script>
     
     <script defer src="https://events.vercount.one/js"></script>
